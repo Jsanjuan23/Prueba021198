@@ -1,0 +1,7 @@
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/rpswa.dswa.cache.json
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.AssemblyInfoInputs.cache
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.AssemblyInfo.cs
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.csproj.CoreCompileInputs.cache
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/Prueba021198/Backend/obj/Debug/net7.0/ClientesApi.sourcelink.json
